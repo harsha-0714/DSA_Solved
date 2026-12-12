@@ -63,6 +63,7 @@
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/harsha-0714/DSA_Solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/harsha-0714/DSA_Solved/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/harsha-0714/DSA_Solved/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harsha-0714/DSA_Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harsha-0714/DSA_Solved/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/harsha-0714/DSA_Solved/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/harsha-0714/DSA_Solved/tree/master/3904-smallest-stable-index-ii) |
@@ -85,6 +86,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/harsha-0714/DSA_Solved/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/harsha-0714/DSA_Solved/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/harsha-0714/DSA_Solved/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harsha-0714/DSA_Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harsha-0714/DSA_Solved/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/harsha-0714/DSA_Solved/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/harsha-0714/DSA_Solved/tree/master/3871-count-commas-in-range-ii) |
@@ -333,6 +335,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/harsha-0714/DSA_Solved/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/harsha-0714/DSA_Solved/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3731-find-missing-elements](https://github.com/harsha-0714/DSA_Solved/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harsha-0714/DSA_Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
@@ -478,6 +481,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harsha-0714/DSA_Solved/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/harsha-0714/DSA_Solved/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/harsha-0714/DSA_Solved/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harsha-0714/DSA_Solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Shortest Path
 |  |
 | ------- |
