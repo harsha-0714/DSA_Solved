@@ -74,6 +74,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/harsha-0714/DSA_Solved/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/harsha-0714/DSA_Solved/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/harsha-0714/DSA_Solved/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harsha-0714/DSA_Solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harsha-0714/DSA_Solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/harsha-0714/DSA_Solved/tree/master/0509-fibonacci-number) |
@@ -650,4 +651,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/harsha-0714/DSA_Solved/tree/master/3411-maximum-subarray-with-equal-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harsha-0714/DSA_Solved/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
